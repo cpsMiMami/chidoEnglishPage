@@ -1,0 +1,95 @@
+:root {
+  --azul: #25548c;
+  --morado: #5b3f9e;
+  --amarillo: #ffe082;
+  --texto: #1d1b24;
+  --suave: #5c5a66;
+  --fondo: #fbf8ff;
+  --tarjeta: #ffffff;
+  --borde: #e6e0f0;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--texto);
+  background: var(--fondo);
+}
+a { color: var(--morado); }
+img { max-width: 100%; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+
+/* barra superior */
+.top { background: #fff; border-bottom: 1px solid var(--borde); position: sticky; top: 0; z-index: 5; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 20px; color: var(--texto); text-decoration: none; }
+.brand img { border-radius: 9px; }
+.top nav a { margin-left: 20px; color: var(--suave); text-decoration: none; font-size: 15px; }
+.top nav a:hover { color: var(--morado); }
+
+/* portada */
+.hero { background: linear-gradient(120deg, var(--azul), var(--morado)); color: #fff; padding: 64px 0 72px; }
+.hero .wrap { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 40px; align-items: center; }
+.hero h1 { font-size: 44px; line-height: 1.15; margin: 0 0 16px; }
+.hero p.lead { font-size: 20px; color: #e6e8ff; margin: 0 0 28px; }
+.hero .shot { justify-self: center; width: 280px; border-radius: 28px; box-shadow: 0 24px 60px rgba(0,0,0,.35); }
+.btn { display: inline-block; padding: 14px 26px; border-radius: 999px; font-weight: 700; text-decoration: none; }
+.btn-main { background: var(--amarillo); color: #2a2340; }
+.btn-ghost { color: #fff; border: 2px solid rgba(255,255,255,.6); margin-left: 10px; }
+.note { font-size: 14px; color: #d8dbff; margin-top: 14px; }
+
+/* aviso */
+.callout { background: #fff7d6; border: 1px solid #f1d97a; border-radius: 16px; padding: 20px 24px; margin: -36px auto 0; position: relative; max-width: 1000px; }
+.callout strong { display: block; font-size: 18px; margin-bottom: 4px; }
+
+section { padding: 56px 0 8px; }
+section h2 { font-size: 30px; margin: 0 0 24px; }
+
+/* funciones */
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.card { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 18px; padding: 22px; }
+.card .ico { font-size: 28px; }
+.card h3 { margin: 8px 0 6px; font-size: 19px; }
+.card p { margin: 0; color: var(--suave); font-size: 16px; }
+
+/* capturas */
+.shots { display: flex; gap: 16px; overflow-x: auto; padding-bottom: 12px; scroll-snap-type: x mandatory; }
+.shots img { width: 230px; flex: none; border-radius: 16px; scroll-snap-align: start; box-shadow: 0 6px 18px rgba(40,30,80,.15); }
+
+/* preguntas */
+details { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 14px; padding: 14px 20px; margin-bottom: 10px; }
+summary { cursor: pointer; font-weight: 600; }
+details p { margin: 10px 0 2px; color: var(--suave); }
+
+/* contacto */
+.contact { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 18px; padding: 28px; text-align: center; }
+.contact a.mail { font-size: 22px; font-weight: 700; }
+
+/* documento */
+.doc { background: #fff; border: 1px solid var(--borde); border-radius: 18px; padding: 32px 40px; margin-top: 32px; margin-bottom: 32px; max-width: 820px; }
+.doc h1 { font-size: 32px; margin-top: 0; }
+.doc h2 { font-size: 22px; margin-top: 32px; }
+.doc li { margin-bottom: 8px; }
+
+/* pie */
+.foot { border-top: 1px solid var(--borde); margin-top: 56px; padding: 24px 0; font-size: 15px; color: var(--suave); }
+.foot .wrap { display: flex; flex-wrap: wrap; gap: 20px; }
+.foot span { margin-right: auto; }
+.foot a { color: var(--suave); }
+
+@media (max-width: 760px) {
+  .hero .wrap { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 34px; }
+  .hero .shot { width: 220px; }
+  .grid { grid-template-columns: 1fr; }
+  .top nav a { margin-left: 12px; font-size: 14px; }
+  .doc { padding: 22px; }
+  .btn-ghost { margin: 12px 0 0; }
+}
+
+@media (max-width: 520px) {
+  .top nav a:not(:last-child) { display: none; }
+  .hero h1 { font-size: 30px; }
+  .callout { margin-top: -24px; }
+}

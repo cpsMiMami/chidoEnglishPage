@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad de ChidoEnglish</title>
+<meta name="description" content="Cómo ChidoEnglish maneja tu información: sin cuentas, sin anuncios y sin rastreadores.">
+<link rel="icon" href="img/icono.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./"><img src="img/icono.png" alt="" width="36" height="36"> ChidoEnglish</a>
+  <nav><a href="./#funciones">Funciones</a><a href="./#preguntas">Preguntas</a><a href="./#contacto">Contacto</a></nav>
+</div></header>
+<main class="wrap doc">
+<h1>Política de privacidad de ChidoEnglish</h1>
+<p><strong>Última actualización:</strong> 19 de diciembre de 2026</p>
+<p>Esta política describe cómo ChidoEnglish ("la app"), desarrollada por Rick Solutions, maneja la información cuando la usas.</p>
+<h2>Resumen</h2>
+<p>ChidoEnglish está diseñada para funcionar sin conexión. No tiene cuentas de usuario, no muestra anuncios, no usa herramientas de analítica ni rastreadores publicitarios, y no recolecta ni transmite tus datos personales a ningún servidor propio del desarrollador. La única información que sale del dispositivo son los datos técnicos de diagnóstico que el componente de traducción de Google (ML Kit) envía a Google, descritos abajo.</p>
+<h2>Qué información maneja la app y dónde se guarda</h2>
+<ul><li><strong>Libros que importas (EPUB):</strong> se copian y se guardan únicamente en el almacenamiento privado de la app en tu propio dispositivo. Nunca se suben a ningún servidor.</li><li><strong>Progreso de lectura, portadas, y preferencias de voz/velocidad/tamaño de letra:</strong> se guardan localmente en tu dispositivo (almacenamiento privado de la app). No se sincronizan ni se envían a ningún lado.</li><li><strong>Estadísticas de estudio (días de racha, tiempo escuchado) y horario del recordatorio:</strong> se guardan solo en tu dispositivo y no se envían a ningún lado.</li><li><strong>Exportación de vocabulario (CSV):</strong> el archivo se genera en tu dispositivo y solo se comparte con la app que tú elijas en el menú de compartir.</li><li><strong>Palabras y frases que tocas para traducir:</strong> se envían únicamente al servicio de traducción en el dispositivo de Google ML Kit para obtener la traducción; ver la sección siguiente.</li></ul>
+<p>La app no recolecta nombre, correo, ubicación, contactos, fotos ni ningún otro dato personal.</p>
+<h2>Servicios de terceros usados</h2>
+<p>La app usa estas funciones del sistema Android / Google Play Services, que pueden acceder a internet únicamente para su propio funcionamiento:</p>
+<ol><li><strong>Android TextToSpeech</strong> (motor de voz del sistema operativo) — usado para leer el texto en voz alta. La primera vez que se usa una voz nueva, Android puede necesitar descargar los datos de esa voz. Esto está sujeto a la política de privacidad de tu proveedor de Android (Google u otro fabricante).</li><li><strong>Google ML Kit Translation</strong> — usado para traducir palabras y frases directamente en tu dispositivo ("on-device"), en la dirección que corresponda según el idioma del libro: de inglés a español para libros en inglés, y de español a inglés para libros en español. La primera vez que se usa cada dirección, ML Kit descarga su propio modelo de traducción (~30 MB); después de esa descarga, esa dirección funciona sin conexión (si lees en ambos idiomas, se descargan dos modelos, uno por dirección). El texto que se traduce se procesa en el dispositivo, no en servidores de Google, salvo por la descarga inicial de cada modelo. Además, ML Kit envía a Google datos técnicos de diagnóstico y uso (por ejemplo: fabricante y modelo del dispositivo, versión de Android, versión de la app, idiomas de traducción usados y métricas de rendimiento), cifrados en tránsito, que Google usa para mantener y mejorar el servicio. No incluyen el texto que traduces, tus libros ni ningún dato que te identifique, y Google no los comparte con terceros. Este servicio está sujeto a los <a href="https://developers.google.com/terms">Términos de Servicio de las API de Google</a> y a la <a href="https://policies.google.com/privacy">Política de Privacidad de Google</a>.</li><li><strong>Google Play Billing</strong> — solo si compras el desbloqueo Pro. El pago lo procesa por completo Google Play: la app nunca ve ni guarda tus datos de pago, y solo recibe de Google la confirmación de que la compra existe. Está sujeto a los <a href="https://play.google.com/about/play-terms/">Términos de Servicio de Google Play</a> y a la <a href="https://policies.google.com/privacy">Política de Privacidad de Google</a>.</li></ol>
+<p>ChidoEnglish no controla ni tiene acceso a los datos que estos servicios de Google puedan procesar en el curso de su propio funcionamiento (por ejemplo, la descarga de un modelo o una voz).</p>
+<h2>Permisos que solicita la app</h2>
+<ul><li><strong>Internet / estado de red:</strong> usados exclusivamente para las descargas únicas mencionadas arriba (modelo de traducción, datos de voz). La app no hace ninguna otra llamada de red.</li><li><strong>Acceso a archivos:</strong> solo al archivo EPUB específico que tú eliges explícitamente al importar un libro (a través del selector de archivos del sistema) o que abres con "Abrir con ChidoEnglish" desde otra app, no a todo tu almacenamiento.</li><li><strong>Notificaciones:</strong> para mostrar los controles de reproducción mientras escuchas un libro y, si lo tienes activado, el recordatorio diario de repaso. Puedes desactivar el recordatorio dentro de la app (Vocabulario → campana).</li><li><strong>Servicio en primer plano (reproducción multimedia):</strong> para que la lectura continúe con la pantalla apagada o desde Android Auto.</li><li><strong>Ejecutar al iniciar el dispositivo:</strong> solo para volver a programar el recordatorio diario después de reiniciar el teléfono.</li></ul>
+<h2 id="borrar">Cómo borrar tus datos</h2>
+<p>Como todo se guarda solo en tu dispositivo, tú tienes el control total:</p>
+<ul><li><strong>Un libro:</strong> en la Librería, mantén presionado el libro (o toca ⋮) → "Eliminar libro".</li><li><strong>Una palabra del vocabulario:</strong> desliza la palabra hacia un lado.</li><li><strong>Todo:</strong> Ajustes de Android → Apps → ChidoEnglish → Almacenamiento → "Borrar datos", o desinstala la app. El desarrollador no guarda ninguna copia, así que no hay nada más que solicitar.</li></ul>
+<h2>Menores de edad</h2>
+<p>La app no está dirigida específicamente a menores de 13 años y no recolecta información de ningún usuario, independientemente de su edad.</p>
+<h2>Cambios a esta política</h2>
+<p>Si esta política cambia, se actualizará la fecha al inicio de este documento. La versión vigente siempre está publicada en <a href="https://cpsmimami.github.io/chidoEnglish/privacidad.html">https://cpsmimami.github.io/chidoEnglish/privacidad.html</a></p>
+<h2 id="contacto">Contacto</h2>
+<p>Si tienes preguntas sobre esta política, puedes contactar a: <strong><a href="mailto:ricksolutionsupport@gmail.com">ricksolutionsupport@gmail.com</a></strong></p>
+</main>
+<footer class="foot"><div class="wrap">
+  <span>© 2026 Rick Solutions</span>
+  <a href="./">Inicio</a><a href="privacidad.html">Privacidad</a><a href="mailto:ricksolutionsupport@gmail.com">ricksolutionsupport@gmail.com</a>
+</div></footer>
+</body>
+</html>
