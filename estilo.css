@@ -1,12 +1,16 @@
+/* Mismos colores y tipografía que la app (tema de marca: azul y dorado del icono, Nunito). */
+@font-face { font-family: "Nunito"; src: url("fonts/nunito_bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Nunito"; src: url("fonts/nunito_extrabold.ttf") format("truetype"); font-weight: 800; font-display: swap; }
 :root {
   --azul: #25548c;
-  --morado: #5b3f9e;
-  --amarillo: #ffe082;
-  --texto: #1d1b24;
-  --suave: #5c5a66;
-  --fondo: #fbf8ff;
+  --marino: #0f2c52;
+  --primario: #1e5fa6;
+  --amarillo: #ffd080;
+  --texto: #191c20;
+  --suave: #4f5562;
+  --fondo: #f9f9ff;
   --tarjeta: #ffffff;
-  --borde: #e6e0f0;
+  --borde: #dde3ee;
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
@@ -16,7 +20,9 @@ body {
   color: var(--texto);
   background: var(--fondo);
 }
-a { color: var(--morado); }
+a { color: var(--primario); }
+h1, h2, h3, summary, .brand, .btn { font-family: "Nunito", system-ui, sans-serif; }
+h1, h2 { font-weight: 800; }
 img { max-width: 100%; }
 .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
 
@@ -26,18 +32,18 @@ img { max-width: 100%; }
 .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 20px; color: var(--texto); text-decoration: none; }
 .brand img { border-radius: 9px; }
 .top nav a { margin-left: 20px; color: var(--suave); text-decoration: none; font-size: 15px; }
-.top nav a:hover { color: var(--morado); }
+.top nav a:hover { color: var(--primario); }
 
 /* portada */
-.hero { background: linear-gradient(120deg, var(--azul), var(--morado)); color: #fff; padding: 64px 0 72px; }
+.hero { background: linear-gradient(120deg, var(--azul), var(--marino)); color: #fff; padding: 64px 0 72px; }
 .hero .wrap { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 40px; align-items: center; }
 .hero h1 { font-size: 44px; line-height: 1.15; margin: 0 0 16px; }
-.hero p.lead { font-size: 20px; color: #e6e8ff; margin: 0 0 28px; }
+.hero p.lead { font-size: 20px; color: #dde8f8; margin: 0 0 28px; }
 .hero .shot { justify-self: center; width: 280px; border-radius: 28px; box-shadow: 0 24px 60px rgba(0,0,0,.35); }
 .btn { display: inline-block; padding: 14px 26px; border-radius: 999px; font-weight: 700; text-decoration: none; }
-.btn-main { background: var(--amarillo); color: #2a2340; }
+.btn-main { background: var(--amarillo); color: #2b1700; }
 .btn-ghost { color: #fff; border: 2px solid rgba(255,255,255,.6); margin-left: 10px; }
-.note { font-size: 14px; color: #d8dbff; margin-top: 14px; }
+.note { font-size: 14px; color: #c9d9f0; margin-top: 14px; }
 
 /* aviso */
 .callout { background: #fff7d6; border: 1px solid #f1d97a; border-radius: 16px; padding: 20px 24px; margin: -36px auto 0; position: relative; max-width: 1000px; }
@@ -55,7 +61,7 @@ section h2 { font-size: 30px; margin: 0 0 24px; }
 
 /* capturas */
 .shots { display: flex; gap: 16px; overflow-x: auto; padding-bottom: 12px; scroll-snap-type: x mandatory; }
-.shots img { width: 230px; flex: none; border-radius: 16px; scroll-snap-align: start; box-shadow: 0 6px 18px rgba(40,30,80,.15); }
+.shots img { width: 230px; flex: none; border-radius: 16px; scroll-snap-align: start; box-shadow: 0 6px 18px rgba(15,44,82,.15); }
 
 /* preguntas */
 details { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 14px; padding: 14px 20px; margin-bottom: 10px; }
